@@ -1,0 +1,1 @@
+all: main.cpp P2.cpp ; g++ -std=c++17 main.cpp P2.cpp

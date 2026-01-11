@@ -1,0 +1,6 @@
+LOAD simple_entities.txt entities
+LOAD simple_relationships.txt relationships
+PRINT 34a
+HIGHEST
+FINDALL type LI
+EXIT

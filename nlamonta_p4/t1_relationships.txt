@@ -1,0 +1,5 @@
+A eAB B 2
+A friend B 1.5
+B colleague C 2.0
+C neighbor D 3.5
+A route D 0.5

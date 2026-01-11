@@ -1,0 +1,1 @@
+all: main.cpp P0.cpp ; g++ -std=c++11 main.cpp P0.cpp

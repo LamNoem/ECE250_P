@@ -1,0 +1,13 @@
+NEW 5
+ADD 0 slot_zero
+ADD 1 slot_one
+ADD 2 slot_two
+ADD 3 slot_three
+ADD 4 slot_four
+LIST
+SEARCH 3
+SEARCH 9
+ADD 9 also_slot_four
+ADD 14 another_slot_four
+LIST
+EXIT

@@ -1,0 +1,22 @@
+HIGHEST
+PATH A B
+PRINT bad$id
+DELETE bad$id
+LOAD t1_entities.txt entities
+PRINT Z
+HIGHEST
+FINDALL type person
+FINDALL name Carol
+FINDALL type student
+LOAD t1_relationships.txt relationships
+PRINT A
+PRINT C
+PATH A C
+PATH B D
+RELATIONSHIP A friend C 10
+PATH A C
+HIGHEST
+DELETE C
+PRINT A
+HIGHEST
+EXIT

@@ -1,0 +1,4 @@
+A Alice person
+B Bob person
+C Carol place
+D Dan person
